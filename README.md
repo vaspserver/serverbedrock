@@ -1,0 +1,2 @@
+# serverbedrock
+server
